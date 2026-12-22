@@ -1,7 +1,6 @@
-# Instacart
+# Instacart 🛒
 
-###  ⛏️**Status:** Work in Progress ⛏️
-
+![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-yellow?style=for-the-badge)
 ## Overview
 The Instacart Market Basket dataset contains anonymized orders from an online grocery delivery service. Each customer has a history of orders, and each order contains a list of purchased products. 
 
@@ -31,3 +30,12 @@ The Instacart Market Basket dataset contains anonymized orders from an online gr
 - [ ] Power BI dashboard
 - [ ] Key findings and business recommendations
       
+## Repository Structure
+- `01_schema.sql` - Database schema definition and table creation
+- `02_constraints.sql` - Primary keys, foreign keys, and integrity constraints
+- `03_quality_checks.sql` - Data quality validation, null checks, and consistency audits
+- `04_analysis.sql` - Exploratory data analysis (order volume, peak hours/days, product trends)
+- `05_complex_queries.sql` - Advanced SQL queries using CTEs, joins, and window functions
+- `06_repurchase_interval.sql` - Customer reorder behavior and repurchase interval analysis
+- `07_optimization.sql` - Query performance tuning and execution plan analysis (`EXPLAIN ANALYZE`)
+- `08_PowerBI_tables.sql` - Aggregated views/tables prepared for Power BI reporting
